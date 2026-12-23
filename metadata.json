@@ -1,0 +1,6 @@
+{
+  "name": "Wardline EWS",
+  "description": "Clinical early-warning decision-support prototype for patient deterioration, featuring NEWS2 scoring, missing-data handling, explainable alert factors, staff review audit logs, and false-alarm evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
